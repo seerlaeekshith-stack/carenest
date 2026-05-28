@@ -179,25 +179,25 @@ export const LandingPage = () => {
             <g transform="translate(60, 220)">
               <rect width="90" height="45" rx="12" fill="white" className="dark:fill-slate-700 shadow-lg" />
               <circle cx="25" cy="22" r="12" fill="#FFE4E6" />
-              <text x="21" y="27" font-size="12">🥜</text>
-              <text x="44" y="21" font-size="9" fill="#94A3B8" font-family="sans-serif" font-weight="bold">ALLERGY</text>
-              <text x="44" y="32" font-size="10" fill="#EF4444" font-family="sans-serif" font-weight="bold">Severe</text>
+              <text x="21" y="27" fontSize="12">🥜</text>
+              <text x="44" y="21" fontSize="9" fill="#94A3B8" fontFamily="sans-serif" fontWeight="bold">ALLERGY</text>
+              <text x="44" y="32" fontSize="10" fill="#EF4444" fontFamily="sans-serif" fontWeight="bold">Severe</text>
             </g>
 
             {/* Medicine Capsule */}
             <g transform="translate(330, 80)">
               <rect width="110" height="45" rx="12" fill="white" className="dark:fill-slate-700 shadow-lg" />
               <circle cx="25" cy="22" r="12" fill="#DCFCE7" />
-              <text x="19" y="26" font-size="12">💊</text>
-              <text x="45" y="20" font-size="9" fill="#94A3B8" font-family="sans-serif" font-weight="bold">MEDICINE</text>
-              <text x="45" y="32" font-size="10" fill="#22C55E" font-family="sans-serif" font-weight="bold">12:00 PM Due</text>
+              <text x="19" y="26" fontSize="12">💊</text>
+              <text x="45" y="20" fontSize="9" fill="#94A3B8" fontFamily="sans-serif" fontWeight="bold">MEDICINE</text>
+              <text x="45" y="32" fontSize="10" fill="#22C55E" fontFamily="sans-serif" fontWeight="bold">12:00 PM Due</text>
             </g>
 
             {/* Heart Rating */}
             <g transform="translate(200, 310)">
               <rect width="100" height="35" rx="10" fill="white" className="dark:fill-slate-700 shadow-lg" />
-              <text x="12" y="22" font-size="12">❤️</text>
-              <text x="32" y="21" font-size="11" fill="#1E293B" className="dark:fill-slate-200" font-family="sans-serif" font-weight="bold">Safe & Nest</text>
+              <text x="12" y="22" fontSize="12">❤️</text>
+              <text x="32" y="21" fontSize="11" fill="#1E293B" className="dark:fill-slate-200" fontFamily="sans-serif" fontWeight="bold">Safe & Nest</text>
             </g>
           </svg>
         </div>
